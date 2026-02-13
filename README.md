@@ -26,6 +26,7 @@ It provides support for compiling `Triton` and `PyTorch` graphs.
 - 🎓 [Tutorials](docs/tutorials/README.md) - A set of tutorials on Triton kernels and PyTorch models
 - ❓ [FAQ](docs/faq.md) - Frequently asked questions
 - 🏗️ [Developer Guide](docs/developer-guide.md) - Insights on how to develop, debug and profile using our compiler toolchain for Triton kernels and PyTorch models
+- 🗺️ [Codebase Structure](docs/codebase-structure.md) - Orientation guide for newcomers to the codebase
 
 ## License
 
